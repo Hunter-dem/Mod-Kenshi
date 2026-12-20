@@ -82,27 +82,3 @@ The download button serves [`assets/downloads/cal-gabriel-v4.mod`](assets/downlo
 | SHA-256 | `DA06567743C579BD461BE5A9A5E04992C4D12FE91AD28024FE63BA089B69C431` |
 
 The file is byte-identical to the installed working version. The cover artwork is Russian-language original art for the mod; the surrounding site interface switches fully between English and Russian.
-
-## Deploy on Vercel from GitHub
-
-1. Push this folder to your GitHub repository.
-2. In Vercel choose **Add New → Project** and import the repository.
-3. **Framework Preset:** Other. **Build Command:** leave empty. **Output Directory:** `.` (the repository root).
-4. Deploy. `vercel.json` already adds long-lived cache headers for fonts, images and the download.
-
-CLI alternative:
-
-```powershell
-npx vercel
-npx vercel --prod
-```
-
-Production social metadata (`og:url`, `og:image`, `twitter:image`, canonical) already points to `https://kenshimods.vercel.app/`.
-
-## GitHub Pages
-
-The site is plain static files with relative paths, so it also works from a GitHub Pages project subdirectory: **Settings → Pages → Deploy from a branch → main → / (root)**. `vercel.json` is ignored by GitHub Pages.
-
-## Updating the mod
-
-Replace `assets/downloads/cal-gabriel-v4.mod`, update the size/hash copy in `index.html` and `js/i18n.js`, then commit and push. Vercel redeploys automatically after each push to the production branch.
