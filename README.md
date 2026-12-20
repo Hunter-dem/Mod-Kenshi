@@ -79,6 +79,6 @@ The download button serves [`assets/downloads/cal-gabriel-v5.mod`](assets/downlo
 | Mod version | 5 |
 | Game | Kenshi 1.0.68 |
 | File size | 120 815 bytes |
-| SHA-256 | `75B7615E0BE1B89330F46EA0569ABE273C8D2354CDC5612F37DFD4FA70DE4946` |
+| SHA-256 | `317C70098382FFCB20550BE245BAAB86B64FAE1A51E361429D7E13808FC664A9` |
 
 The file is byte-identical to the installed working version. The cover artwork is Russian-language original art for the mod; the surrounding site interface switches fully between English and Russian.
