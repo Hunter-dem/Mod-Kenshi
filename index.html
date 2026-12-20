@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cal Gabriel v4 — a grim expansion for Kenshi 1.0.68</title>
+  <meta name="description" content="Cal Gabriel v4 is a story-driven world expansion for Kenshi 1.0.68. A living Hub, two new shops, the Revival faction, Russian dialogue and fixed Road Guard patrols. Download the mod directly.">
+  <meta name="theme-color" content="#090405">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Cal Gabriel v4 — The road shows no mercy">
+  <meta property="og:description" content="A living Hub. Revival. Russian dialogue and trade. A dark expansion for Kenshi 1.0.68.">
+  <meta property="og:image" content="assets/img/preview-1600x900.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/img/mark-64.png">
+  <link rel="apple-touch-icon" href="assets/img/mark-180.png">
+  <link rel="preload" href="assets/fonts/Oswald-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/GolosText-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="#top" aria-label="Cal Gabriel v4 — back to top" data-i18n-aria-label="brand.home">
+        <img class="brand-mark" src="assets/img/mark-64.png" width="44" height="44" alt="">
+        <span class="brand-copy">
+          <span class="brand-name">Cal Gabriel</span>
+          <span class="brand-sub">v4 · Kenshi 1.0.68</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation" data-i18n-aria-label="nav.main">
+        <a href="#preview" data-i18n="nav.preview">Preview</a>
+        <a href="#features" data-i18n="nav.features">Features</a>
+        <a href="#proof" data-i18n="nav.proof">Verification</a>
+        <a href="#download" data-i18n="nav.install">Install</a>
+        <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria-label="lang.label">
+          <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+          <button type="button" data-lang="ru" aria-pressed="false" lang="ru">RU</button>
+        </div>
+        <a class="nav-cta" href="assets/downloads/cal-gabriel-v4.mod" download="Cal Gabriel.mod">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-i18n="nav.download">Download</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <canvas class="hero-embers" id="embers" aria-hidden="true"></canvas>
+      <div class="hero-grid" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Kenshi 1.0.68 <span class="eyebrow-dot" aria-hidden="true"></span> Cal Gabriel v4</p>
+          <h1 class="hero-title" id="hero-title" data-i18n="hero.title">
+            <span class="hero-line">The Road</span>
+            <span class="hero-line hero-line--accent">Shows No Mercy</span>
+          </h1>
+          <p class="hero-lead" data-i18n="hero.lead">A grim expansion for Kenshi that turns the Hub from a waystation into a living town. New residents and shops, a faction of adventurers called Revival, and Russian dialogue for the people of the wasteland.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="assets/downloads/cal-gabriel-v4.mod" download="Cal Gabriel.mod">
+              <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="23" height="23"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="btn-text"><strong data-i18n="hero.downloadTitle">Download Mod v4</strong><small data-i18n="hero.downloadMeta">.mod · 60 KB · Kenshi 1.0.68</small></span>
+            </a>
+            <a class="btn btn--ghost" href="#preview">
+              <span data-i18n="hero.preview">View Preview</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 4v15m0 0 6-6m-6 6-6-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <ul class="hero-stats" aria-label="The mod in numbers" data-i18n-aria-label="hero.statsAria">
+            <li><strong>77</strong><span data-i18n="hero.stat1">entries</span></li>
+            <li><strong>05</strong><span data-i18n="hero.stat2">dialogue packs</span></li>
+            <li><strong>02</strong><span data-i18n="hero.stat3">new shops</span></li>
+            <li><strong>00</strong><span data-i18n="hero.stat4">broken references</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-art">
+          <div class="hero-art__aura" aria-hidden="true"></div>
+          <div class="hero-art__rings" aria-hidden="true"></div>
+          <img class="hero-art__image" src="assets/img/emblem.webp" width="830" height="842" fetchpriority="high" alt="The Road Guard's skull and two crossed blades against a crimson sun" data-i18n-alt="hero.artAlt">
+          <div class="hero-stamp" aria-hidden="true"><span>verify<br>ok</span><i>v4</i></div>
+          <span class="hero-art__label" aria-hidden="true">Living wasteland · build 04</span>
+        </div>
+      </div>
+
+      <div class="hero-bottom" aria-hidden="true">
+        <span data-i18n="hero.scroll">scroll down</span>
+        <i></i>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span data-i18n="ticker.hub">Living Hub</span><span data-i18n="ticker.revival">Revival</span><span data-i18n="ticker.guard">Road Guard</span><span data-i18n="ticker.shops">Two new shops</span><span data-i18n="ticker.dialogue">Russian dialogue</span><span data-i18n="ticker.heal">Healing ×2</span><span data-i18n="ticker.xp">Experience ×5</span><span data-i18n="ticker.patrols">Patrols fixed</span>
+        </div>
+        <div class="ticker-group">
+          <span data-i18n="ticker.hub">Living Hub</span><span data-i18n="ticker.revival">Revival</span><span data-i18n="ticker.guard">Road Guard</span><span data-i18n="ticker.shops">Two new shops</span><span data-i18n="ticker.dialogue">Russian dialogue</span><span data-i18n="ticker.heal">Healing ×2</span><span data-i18n="ticker.xp">Experience ×5</span><span data-i18n="ticker.patrols">Patrols fixed</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section preview" id="preview" aria-labelledby="preview-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="section-kicker" data-i18n="preview.kicker"><span>01</span> Preview</p>
+          <div class="section-heading">
+            <h2 id="preview-title" data-i18n="preview.title">See the Hub <em>differently</em></h2>
+            <p data-i18n="preview.lead">The official v4 cover art. A crimson sun, a bone-pale warden and two blades — a brief portrait of the road.</p>
+          </div>
+        </header>
+
+        <div data-reveal>
+          <div class="preview-shell" data-tilt>
+            <div class="preview-bar" aria-hidden="true">
+              <span class="preview-label"><i></i> <span data-i18n="preview.label">Cal Gabriel v4 · cover</span></span>
+              <span class="preview-dims">1600 × 900 · jpg</span>
+            </div>
+            <button class="preview-button" id="preview-open" type="button" aria-label="Open preview at full size" data-i18n-aria-label="preview.openAria" aria-haspopup="dialog">
+              <picture>
+                <source srcset="assets/img/preview-1600x900.webp" type="image/webp">
+                <img src="assets/img/preview-1600x900.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Dark Cal Gabriel v4 artwork: a Road Guard skull and crossed blades against a crimson sun, with the Russian tagline The road shows no mercy." data-i18n-alt="preview.alt">
+              </picture>
+              <span class="preview-zoom">
+                <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m15.5 15.5 4.5 4.5M10.5 7.5v6m-3-3h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                <span data-i18n="preview.zoom">Open full size</span>
+              </span>
+            </button>
+            <i class="corner corner--tl" aria-hidden="true"></i><i class="corner corner--tr" aria-hidden="true"></i><i class="corner corner--bl" aria-hidden="true"></i><i class="corner corner--br" aria-hidden="true"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="section-kicker" data-i18n="features.kicker"><span>02</span> What's inside</p>
+          <div class="section-heading">
+            <h2 id="features-title" data-i18n="features.title">The wasteland feels <em>alive</em></h2>
+            <p data-i18n="features.lead">Six sides of v4: from fixed patrol sizes to a new faction that ventures into the ruins to earn its place.</p>
+          </div>
+        </header>
+
+        <div class="feature-grid">
+          <article class="feature-card card-hub" data-reveal>
+            <div class="card-top"><span class="card-index">01</span><span class="card-tag" data-i18n="hub.tag">city</span></div>
+            <h3 data-i18n="hub.title">The Hub wakes up</h3>
+            <p class="card-lead" data-i18n="hub.lead">More residents, stronger bar squads, a Road Guard garrison and new townsfolk moving into empty houses.</p>
+            <div class="metric-row">
+              <div><strong>60</strong><span data-i18n="hub.m1">population cap</span></div>
+              <div><strong>09</strong><span data-i18n="hub.m2">resident squads</span></div>
+              <div><strong>04</strong><span data-i18n="hub.m3">roaming squads</span></div>
+            </div>
+            <div class="hub-orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+          </article>
+
+          <article class="feature-card card-balance" data-reveal>
+            <div class="card-top"><span class="card-index">02</span><span class="card-tag" data-i18n="balance.tag">balance</span></div>
+            <h3 data-i18n="balance.title">Survive easier,<br>grow faster</h3>
+            <p class="card-lead" data-i18n="balance.lead">Healing runs twice as fast and experience flows five times richer. Everything else in the wastes is still out to get you.</p>
+            <div class="balance-pair">
+              <div class="balance-stat"><strong>×2</strong><span data-i18n="balance.heal">healing speed</span></div>
+              <div class="balance-divider" aria-hidden="true"></div>
+              <div class="balance-stat"><strong>×5</strong><span data-i18n="balance.xp">experience gained</span></div>
+            </div>
+          </article>
+
+          <article class="feature-card card-revival" id="revival" data-reveal>
+            <div class="revival-glow" aria-hidden="true"></div>
+            <div class="revival-main">
+              <div class="card-top"><span class="card-index">03</span><span class="card-tag" data-i18n="revival.tag">new faction</span></div>
+              <h3 data-i18n="revival.title">Revival</h3>
+              <p class="card-lead" data-i18n="revival.lead">Adventurers and artisans determined to give the Hub its name back. Their headquarters is in town, but their expeditions go deep into the ruins: for scrap, experience and a chance to come back stronger.</p>
+              <blockquote class="lore-quote" data-i18n="revival.quote">“Rookies die — survivors become veterans.”</blockquote>
+              <div class="inexact-note"><span class="note-mark" aria-hidden="true">i</span><p data-i18n="revival.note">Three fixed equipment tiers and AI patrols. This is pseudo-progression, not individual levelling for a specific NPC.</p></div>
+            </div>
+            <div class="revival-side">
+              <div class="tier" style="--tier:1">
+                <div class="tier-head"><span>I</span><strong data-i18n="revival.tier1name">Rookies</strong><small data-i18n="revival.tier1size">5–6 fighters</small></div>
+                <div class="tier-bar"><i></i></div>
+                <p data-i18n="revival.tier1desc">Weak base template and basic gear.</p>
+              </div>
+              <div class="tier" style="--tier:2">
+                <div class="tier-head"><span>II</span><strong data-i18n="revival.tier2name">Seasoned</strong><small data-i18n="revival.tier2size">5–7 fighters</small></div>
+                <div class="tier-bar"><i></i></div>
+                <p data-i18n="revival.tier2desc">Armour grade 2. Weapon level 1057.</p>
+              </div>
+              <div class="tier" style="--tier:3">
+                <div class="tier-head"><span>III</span><strong data-i18n="revival.tier3name">Veterans</strong><small data-i18n="revival.tier3size">4–5 fighters</small></div>
+                <div class="tier-bar"><i></i></div>
+                <p data-i18n="revival.tier3desc">Armour grade 3. Weapon level 927.</p>
+              </div>
+              <div class="revival-facts">
+                <span data-i18n="revival.fact1"><b>8</b> characters</span>
+                <span data-i18n="revival.fact2"><b>3</b> expeditions</span>
+                <span data-i18n="revival.fact3"><b>+5</b> relations for helping</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card card-dialogue" data-reveal>
+            <div class="card-top"><span class="card-index">04</span><span class="card-tag" data-i18n="dialogue.tag">language</span></div>
+            <h3 data-i18n="dialogue.title">They speak Russian</h3>
+            <p class="card-lead" data-i18n="dialogue.lead">Five dialogue packs and 28 branching lines in Russian. A guard explains who holds the roads, scavengers demand your coin, and Revival remembers a helping hand.</p>
+            <div class="dialogue-box" aria-label="Dialogue example" data-i18n-aria-label="dialogue.boxAria">
+              <div class="dialogue-head"><span class="dialogue-avatar" aria-hidden="true"></span><span data-i18n="dialogue.speaker">revival member</span><i></i></div>
+              <p class="dialogue-npc" data-i18n="dialogue.npc">“Want to help? Then keep your word — we will remember.”</p>
+              <div class="dialogue-choice" data-i18n="dialogue.choice"><span>I'll help you rebuild.</span><b>+5</b></div>
+            </div>
+            <p class="card-footnote" data-i18n="dialogue.footnote">At the traders, the reply “Show me your goods” opens the trade window.</p>
+          </article>
+
+          <article class="feature-card card-shops" data-reveal>
+            <div class="card-top"><span class="card-index">05</span><span class="card-tag" data-i18n="shops.tag">trade</span></div>
+            <h3 data-i18n="shops.title">Two shops. One Hub.</h3>
+            <p class="card-lead" data-i18n="shops.lead">Both are confirmed working in the live game. They occupy existing empty houses, buy stolen goods and restock their assortment.</p>
+            <div class="shop-grid">
+              <div class="shop-tile shop-tile--travel">
+                <span class="shop-code">01 / TRAVEL</span>
+                <h4 data-i18n="shops.travelTitle">Wayfarer's Shop</h4>
+                <p data-i18n="shops.travelDesc">Food, medkits, backpacks and everything you need on the road.</p>
+                <div class="shop-meta"><span data-i18n="shops.travelMeta1">stock 70</span><span data-i18n="shops.travelMeta2">price factor 1.25</span></div>
+              </div>
+              <div class="shop-tile shop-tile--arms">
+                <span class="shop-code">02 / ARMS</span>
+                <h4 data-i18n="shops.armsTitle">The Armoury</h4>
+                <p data-i18n="shops.armsDesc">Weapons, armour, bolts, crossbows and rare heavy goods.</p>
+                <div class="shop-meta"><span data-i18n="shops.armsMeta1">stock 100</span><span data-i18n="shops.armsMeta2">cash 12,000</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card card-patrol" data-reveal>
+            <div class="card-top"><span class="card-index">06</span><span class="card-tag" data-i18n="patrol.tag">order</span></div>
+            <h3 data-i18n="patrol.title">Patrols in formation</h3>
+            <p class="card-lead" data-i18n="patrol.lead">The runaway 5–100 and 8–100 squad sizes are gone. Road Guard units now have a headcount you can actually plan for.</p>
+            <div class="patrol-rows">
+              <div class="patrol-row">
+                <span class="patrol-name" data-i18n="patrol.name1">Patrol</span>
+                <span class="patrol-formula" data-i18n="patrol.formula1"><b>4–6</b> guards <i>+</i> <b>1–2</b> heavy <i>+</i> captain</span>
+                <span class="patrol-total"><small data-i18n="patrol.total">total</small>6–9</span>
+              </div>
+              <div class="patrol-row">
+                <span class="patrol-name" data-i18n="patrol.name2">Sweep</span>
+                <span class="patrol-formula" data-i18n="patrol.formula2"><b>7–9</b> guards <i>+</i> <b>2–3</b> heavy <i>+</i> captain</span>
+                <span class="patrol-total"><small data-i18n="patrol.total">total</small>10–13</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section proof" id="proof" aria-labelledby="proof-title">
+      <div class="container">
+        <div class="proof-panel" data-reveal>
+          <div class="proof-copy">
+            <p class="section-kicker" data-i18n="proof.kicker"><span>03</span> Verification</p>
+            <h2 id="proof-title" data-i18n="proof.title">Not just words.<br><em>Proof.</em></h2>
+            <p data-i18n="proof.lead">The mod's structure is checked by an automated validator, and its stability and shops have already been confirmed in the live game. Russian text reads correctly and nothing crashes.</p>
+            <div class="terminal" aria-label="Automated check result: VERIFY OK" data-i18n-aria-label="proof.terminalAria">
+              <span class="terminal-prompt">›</span><span class="terminal-cmd">kg verify</span><span class="terminal-line"></span><strong>VERIFY OK</strong>
+            </div>
+          </div>
+          <dl class="proof-stats">
+            <div><dt data-i18n="proof.stat1label">entries in the mod</dt><dd>77</dd><small data-i18n="proof.stat1small">75 new · 2 modified</small></div>
+            <div><dt data-i18n="proof.stat2label">broken references</dt><dd>0</dd><small data-i18n="proof.stat2small">links and dialogue verified</small></div>
+            <div><dt data-i18n="proof.stat3label">dialogue packs</dt><dd>05</dd><small data-i18n="proof.stat3small">28 lines · 1 trade action</small></div>
+            <div><dt data-i18n="proof.stat4label">confirmed in game</dt><dd>100%</dd><small data-i18n="proof.stat4small">stability and shops working</small></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section download" id="download" aria-labelledby="download-title">
+      <div class="container">
+        <div class="download-panel" data-reveal>
+          <div class="download-bg" aria-hidden="true"></div>
+          <div class="download-copy">
+            <p class="section-kicker" data-i18n="download.kicker"><span>04</span> Download</p>
+            <h2 id="download-title" data-i18n="download.title">The road waits.<br><em>Claim your Hub.</em></h2>
+            <p data-i18n="download.lead">One file, no launchers and no mandatory dependencies. Download Cal Gabriel v4 and start a new story in the wastes.</p>
+            <a class="btn btn--primary btn--large" href="assets/downloads/cal-gabriel-v4.mod" download="Cal Gabriel.mod">
+              <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="btn-text"><strong data-i18n="download.btnTitle">Download Cal Gabriel v4</strong><small data-i18n="download.btnMeta">Cal Gabriel.mod · 60,292 bytes</small></span>
+            </a>
+            <p class="checksum"><span class="checksum-label">SHA-256</span><code title="DA06567743C579BD461BE5A9A5E04992C4D12FE91AD28024FE63BA089B69C431">DA065677…B69C431</code><span class="checksum-ok"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="m5 12 4 4 10-10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="download.checksumOk">matches the installed version</span></span></p>
+          </div>
+
+          <div class="install">
+            <h3 class="install-title" data-i18n="download.installTitle">Three-step install</h3>
+            <ol class="install-steps">
+              <li>
+                <span class="step-num">01</span>
+                <div><h4 data-i18n="download.step1title">Download the file</h4><p data-i18n="download.step1text">Hit the button on the left. Your browser will save <code>Cal Gabriel.mod</code> — 60,292 bytes.</p></div>
+              </li>
+              <li>
+                <span class="step-num">02</span>
+                <div><h4 data-i18n="download.step2title">Drop it in your mods folder</h4><p data-i18n="download.step2text">Create the folder if it doesn't exist yet and place <code>Cal Gabriel.mod</code> inside. Full path: <code>Kenshi\mods\Cal Gabriel\</code>.</p></div>
+              </li>
+              <li>
+                <span class="step-num">03</span>
+                <div><h4 data-i18n="download.step3title">Enable it in the launcher</h4><p data-i18n="download.step3text">Launch Kenshi, tick <strong>Cal Gabriel.mod</strong> and load in. For the shops, headquarters and new residents, start a new game or import an existing save.</p></div>
+              </li>
+            </ol>
+            <div class="install-note">
+              <span class="note-mark" aria-hidden="true">!</span>
+              <p data-i18n="download.note"><strong>Old saves.</strong> If you simply continue an old game, the new resident squads may not appear. A new game or a save import is required.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top" aria-label="Cal Gabriel v4 — back to top" data-i18n-aria-label="brand.home">
+        <img class="brand-mark" src="assets/img/mark-64.png" width="40" height="40" alt="">
+        <span class="brand-copy"><span class="brand-name">Cal Gabriel</span><span class="brand-sub" data-i18n="brand.subFooter">version 4 · december 2026</span></span>
+      </a>
+      <nav class="footer-nav" aria-label="Footer navigation" data-i18n-aria-label="nav.footer">
+        <a href="#preview" data-i18n="nav.preview">Preview</a><a href="#features" data-i18n="nav.features">Features</a><a href="#proof" data-i18n="nav.proof">Verification</a><a href="#download" data-i18n="nav.download">Download</a>
+      </nav>
+      <div class="footer-legal"><p data-i18n="footer.legal1">Fan-made modification. Not affiliated with Lo-Fi Games.</p><p>Kenshi © Lo-Fi Games. Cal Gabriel v4 © 2026.</p></div>
+    </div>
+  </footer>
+
+  <dialog class="preview-dialog" id="preview-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-bar">
+      <h2 id="dialog-title" data-i18n="dialog.title">Cal Gabriel v4 <span>· cover 1600 × 900</span></h2>
+      <button class="dialog-close" id="preview-close" type="button" aria-label="Close preview" data-i18n-aria-label="dialog.closeAria">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <img src="assets/img/preview-1600x900.jpg" width="1600" height="900" alt="Enlarged Cal Gabriel v4 preview" data-i18n-alt="dialog.alt">
+  </dialog>
+
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
