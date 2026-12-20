@@ -4,6 +4,8 @@ A dark, cinematic landing page for **Cal Gabriel v4**, a fan-made expansion for 
 
 The repository is in English. The website ships with a full **English / Russian** language switch; English is the default.
 
+**Live site:** [kenshimods.vercel.app](https://kenshimods.vercel.app/) — English by default, Russian via the RU switch or [/?lang=ru](https://kenshimods.vercel.app/?lang=ru).
+
 ![Cal Gabriel v4 website — desktop hero](docs/screenshot-desktop.jpg)
 
 Mobile view: [docs/screenshot-mobile.jpg](docs/screenshot-mobile.jpg).
@@ -95,7 +97,7 @@ npx vercel
 npx vercel --prod
 ```
 
-After the first deployment, replace the relative `og:image` paths in `index.html` and `js/i18n.js` with absolute URLs on the production domain so social previews resolve everywhere.
+Production social metadata (`og:url`, `og:image`, `twitter:image`, canonical) already points to `https://kenshimods.vercel.app/`.
 
 ## GitHub Pages
 
